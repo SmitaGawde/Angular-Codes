@@ -1,0 +1,28 @@
+<h1>Replay Subject Operator</h1>
+<input type="text" #vedioname placeholder="Enter Vedio">
+<button (click)="GetVedio(vedioname)">Add Vedio</button>
+<div class="row">
+    <div class="col-md-4">
+        <h2>User 1</h2>
+        <button (click)="Subscribe()">{{buttoncaption}} </button>
+        <ul id="Container1" *ngFor ="let item of Vediolist">
+            <li>{{item}}</li>
+        </ul>
+    </div>
+    <div class="col-md-4">
+        <h2>User 2</h2>
+        <button (click)="Subscribe1()">{{button1caption}} </button>
+        <ul id="Container1" *ngFor ="let item of Vediolist2">
+            <li>{{item}}</li>
+        </ul>
+        
+    </div>
+    <div class="col-md-4">
+        <h2>User 2</h2>
+        <button (click)="Subscribe2()">{{button2caption}} </button>
+        <ul id="Container1" *ngFor ="let item of Vediolist3">
+            <li>{{item}}</li>
+        </ul>
+        
+    </div>        
+</div>

@@ -1,0 +1,22 @@
+
+
+<h1>Product Data</h1>
+<button (click)="getproductdata()">get product data</button>
+
+<li *ngFor="let item of productdata; let i = index">
+  <strong>Product {{ i + 1 }}</strong>
+  <ul>
+    <li>Name: {{ item.name }}</li>
+    <li>Brand: {{ item.brand }}</li>
+    <li>Price: {{ item.price }}</li>
+  </ul>
+</li>
+<!-- ( item of productdata;let i = index)
+{
+  
+  <li>{{productdata.indexOf(item) + 1}}</li>
+  <li>Name : {{item.name}} </li>
+  <li>brand : {{item.brand}}</li>
+  <li>price :{{item.price}}</li>
+
+} -->

@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "name": "Vedanshi",
+      "age": "3.5",
+      "email": "vedanshi@gmail.com",
+      "id": "9264"
+    },
+    {
+      "name": "Smita",
+      "age": "41",
+      "email": "Smita@gmail.com",
+      "id": "b740"
+    },
+    {
+      "name": "Rajesh",
+      "age": 45,
+      "email": "Rajesh@gmail.com",
+      "id": "9f91"
+    },
+    {
+      "name": "Avaneesh",
+      "age": 14,
+      "email": "Avaneesh@gmail.com",
+      "id": "cec3"
+    },
+    {
+      "name": "Atharv",
+      "age": 4,
+      "email": "Atharv@gmail.com",
+      "id": "00c8"
+    },
+    {
+      "id": "0f8b",
+      "name": "Rahul",
+      "age": "25",
+      "email": "rahul@gmail.com"
+    },
+    {
+      "id": "7a5e",
+      "name": "adAS",
+      "age": "15",
+      "email": "qwewe@test.com"
+    }
+  ]
+}

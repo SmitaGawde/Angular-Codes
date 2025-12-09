@@ -1,0 +1,5 @@
+git config --global --add safe.directory "D:\SMITA\Interview Practice\Angular practice\Angular codes\versal github deployment\angular-vercel"
+
+
+git --version
+

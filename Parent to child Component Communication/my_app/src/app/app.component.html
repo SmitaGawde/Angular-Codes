@@ -1,0 +1,26 @@
+<app-user [user]="username" [city] ="city"></app-user>
+
+<h2>Name</h2>
+<select #Selecteduser (change)="Selectuser(Selecteduser.value)">
+  <option value="Vedanshi">Vedanshi</option>
+  <option value="Smita">Smita</option>
+  <option value="Rajesh">Rajesh</option>
+  <option value="Gawde">Gawde</option>
+</select>
+
+<h2>City</h2>
+<select #Selectedcity (change)="Selectcity(Selectedcity.value)">
+  <option value="Mumbai">Mumbai</option>
+  <option value="Delhi">Delhi</option>
+  <option value="Kolkatta">Kolkatta</option>
+  <option value="Chennai">Chennai</option>
+</select>
+
+<ul>
+  @for (Cricketer of Cricketers;track Cricketer)
+  {
+    <li>
+      <app-user [Cricketer]="Cricketer"></app-user>
+    </li>
+  }
+</ul>

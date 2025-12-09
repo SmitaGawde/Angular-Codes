@@ -1,0 +1,29 @@
+{
+"users":[
+    {
+        "name":"Vedanshi",
+        "age":3,
+        "email":"vedanshi@gmail.com"
+    },
+    {
+        "name":"Smita",
+        "age":41,
+        "email":"Smita@gmail.com"
+    },
+    {
+        "name":"Rajesh",
+        "age":45,
+        "email":"Rajesh@gmail.com"
+    },
+    {
+        "name":"Avaneesh",
+        "age":14,
+        "email":"Avaneesh@gmail.com"
+    },
+    {
+        "name":"Atharv",
+        "age":4,
+        "email":"Atharv@gmail.com"
+    }
+]
+}

@@ -1,0 +1,14 @@
+li.techlist {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.error {
+    border: red;
+    color: red;
+}
+.Complete {
+    border: green;
+    color: green;
+}

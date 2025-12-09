@@ -1,0 +1,59 @@
+<h1>Users Data</h1>
+
+
+<form #userform = "ngForm" (ngSubmit)="saveUsers(userform.value)">
+  <input type="text" name="name" placeholder="Enter Name" [ngModel]="selecteduser?.name">
+  <br><br>
+  <input type="text" name="age" placeholder="Enter Age" [ngModel]="selecteduser?.age">
+  <br><br>
+  <input type="text" name="email" placeholder="Enter Email" [ngModel]="selecteduser?.email">
+  <br><br>
+  @if (selecteduser?.id != undefined)
+  {
+  <button >Update User</button>
+  }
+  @else 
+  {
+    <button >Add User</button>
+    
+  }
+</form>
+
+
+<table border="true" >
+  <thead>
+  <tr>
+    <th align="center">Name</th>
+    <th align="center">Age</th>
+    <th align="center">Email</th>
+    <th>-</th>
+    <th>-</th>
+  </tr>
+  </thead>
+  <tbody>
+  @for (u of usersdata ;track u)
+  {
+  <tr>
+    <td align="left">{{u.name}}</td>
+    <td align="left">{{u.age}}</td>
+    <td align="left">{{u.email}}</td>
+    <td>
+      <button (click)="deleteusers(u.id)">Delete</button>
+    </td>
+    <td>
+      <button (click)="Selectusers(u.id)">Update User</button>
+    </td>
+  </tr>
+  }
+  </tbody>
+</table>
+
+<!-- @for (u of usersdata ;track u)
+{
+  <ul>
+  <li>{{u.name}}</li>
+  <li>{{u.age}}</li>
+  <li>{{u.email}}</li>
+  </ul>
+
+} -->

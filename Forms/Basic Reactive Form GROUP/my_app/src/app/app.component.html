@@ -1,0 +1,24 @@
+<h1>basic reactive form group</h1>
+<form [formGroup]="profileForm" (ngSubmit)="OnSubmit()" >
+
+  <input type="text" placeholder="Enter Name" formControlName = "name" >
+  <!-- <span class="error" *ngIf="name?.hasError('required')"> Invalid Name</span> -->
+  <span class="error" *ngIf="name?.hasError('required') ||name?.invalid && (name?.dirty || name?.touched)"> Invalid Name</span>
+  <br>
+  <input type="text" placeholder="Enter password" formControlName = "password">
+  <span class="error" *ngIf="password?.hasError('required') ||password?.invalid && (password?.dirty || password?.touched)"> 
+    Invalid Password</span>
+  <br>
+  <input type="text" placeholder="Enter email" formControlName = "email">
+    <span class="error" *ngIf="email?.hasError('required') ||email?.invalid && (email?.dirty || email?.touched)"> 
+    Invalid Password</span>
+  <br>
+  <button>Login</button>
+  <!-- <button type="button" (click)="setvalue()">Setvalues </button> -->
+  <!-- <h3>{{this.profileForm.value.name}} </h3>
+  <h3> {{this.profileForm.value.password}}</h3>
+  <h3> {{this.profileForm.value.email}}</h3> -->
+  <h3>{{name?.value}} </h3>
+  <h3> {{password?.value}}</h3>
+  <h3> {{email?.value}}</h3>
+</form>

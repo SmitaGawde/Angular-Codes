@@ -1,0 +1,33 @@
+<!-- https://dummyjson.com/products -->
+
+<!-- 
+<ul>
+  <li *ngFor="let item of productData ; let i = index">
+    <ul>
+        <li><b>Product {{i+1}}</b></li>
+        <li><a href="{{item.thumbnail}}"></a></li>
+        <li><b>Title : </b> {{item.title}}</li>
+        <li><b>Description : </b>{{item.description}}</li>
+        <li><b>Price : </b>{{item.price}}</li>
+        <li><b>Rating : </b>{{item.rating}}</li>        
+    </ul>         
+  </li>
+</ul> -->
+
+@for(item of productData;track item.id)
+{
+      <ul>
+        <!-- <li><b>Product {{i+1}}</b></li> -->
+        <img src="{{item.thumbnail}}">
+        <li><b>Title : </b> {{item.title}}</li>
+        <li><b>Description : </b>{{item.description}}</li>
+        <li><b>Price : </b>{{item.price}}</li>
+        <li><b>Rating : </b>{{item.rating}}</li>      
+        <ul><b>Dimensions</b>
+        <li><b>Width : </b>{{item.dimensions.width}}</li>
+        <li><b>Height : </b>{{item.dimensions.height}}</li>
+        <li><b>Depth : </b>{{item.dimensions.depth}}</li>
+        </ul>  
+        
+    </ul>  
+}

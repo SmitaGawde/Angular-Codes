@@ -1,0 +1,8 @@
+<app-user (Getusers)="HandleUsers($event)">
+</app-user>
+<ul>
+@for (usr of usernames;track usr)
+{
+    <li>{{usr}}</li> 
+}
+</ul>

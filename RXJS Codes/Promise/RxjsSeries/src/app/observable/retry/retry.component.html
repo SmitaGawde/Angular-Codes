@@ -1,0 +1,44 @@
+<h1>Retry ,Scan,Retry When, Delay</h1>
+
+<!-- <button ></button> -->
+<button class="btn btn-primary" type="button" (click)="getData()" >
+  <span *ngIf="Fetching" class="spinner-border spinner-border-sm" aria-hidden="true" ></span>
+  <span class="visually-hidden" role="status"></span>
+  {{Fetching == true? 'Fetching....' : 'Fetch Data'}}
+</button>
+<span [ngStyle]="{ color: status == 'Data Fetched' ? 'green' : 'red' }">{{status}}</span>
+
+<!-- <table>
+    <thead>
+        <th>ID</th>
+        <th>Title</th>
+        <th>Description</th>
+        <th>Category</th>
+    </thead>
+    
+</table> -->
+<hr>
+@for (p of productData;track p)
+{
+    <ul>
+        <li><strong>ID : </strong>{{p.id}}</li>
+        <li><strong>Title : </strong>{{p.title}}</li>
+        <li><strong>Description : </strong>{{p.description}}</li>
+        <li><strong>Price : </strong>{{p.price}}</li>
+        <li><strong>Category : </strong>{{p.category}}</li>
+        <li><strong>Stock : </strong>{{p.stock}}</li>
+        <li><strong>Tags : </strong>{{p.tags}}</li>
+        <li><strong>Dimentions : </strong>{{p.dimensions}}
+        <ul>
+            <li><strong>Width : </strong>{{p.dimensions.width}}
+            <li><strong>Height : </strong>{{p.dimensions.height}}
+            <li><strong>Depth : </strong>{{p.dimensions.depth}}
+        </ul>
+        </li>
+        <!-- <li><img src="{{p.images}}"> </li> -->
+        <hr><hr>
+    </ul>
+    
+}
+
+

@@ -1,0 +1,11 @@
+<p>datathroughapi works!</p>
+<button (click)="fetchdata()">Get data</button>
+@for (item of data;track item)
+{
+
+    <h1>id :  {{item.id}}</h1> <br>
+    <h1>body : {{item.body}}</h1><br>
+    <h1>title : {{item.title}}</h1><br>
+    <h1>userid :  {{item.userid}}</h1><br>
+    <hr><br><br>
+}
